@@ -6,3 +6,87 @@ d = { 'syms': {},
                 'doc_host': 'https://bthek1.github.io',
                 'doc_baseurl': '/Electrical_Docs',
                 'lib_path': 'Electrical_Docs'}}
+
+docs = { 'Docs': [ ('Physics Equations', 'Physics_Equations.md', 'Physics Equations'),
+            ( 'Electromagnetic Equations',
+              'Electromagnetic_Equations.md',
+              'Electromagnetism is described by **Maxwell’s equations**, **the Lorentz force**, **wave equations**, '
+              '**energy in EM fields**, and **electromagnetic induction**. Below is a complete breakdown of these '
+              'concepts.'),
+            ( 'Electricity Equations',
+              'Electricity_Equations.md',
+              'Electrical engineering is a field of engineering that deals with the study and application of '
+              'electricity, electronics, and electromagnetism. This document covers key concepts, equations, and '
+              'examples essential for an electrical engineer.'),
+            ( 'Network Theorems',
+              'Network_Theorems.md',
+              'Superposition, source transformation, Thevenin, Norton and maximum power transfer, each checked against '
+              'a full nodal solution of one example circuit.'),
+            ( 'Three-Phase Power Systems',
+              'Three_Phase_Power_Systems.md',
+              'Phasors, star and delta, three-phase power, power factor correction, why transmission runs at high '
+              'voltage, and how the grid keeps supply equal to demand, worked for a 230/400 V, 50 Hz system.'),
+            ( 'Utility Single Line Diagrams',
+              'Utility_SLD.md',
+              'How to read a utility single line diagram (SLD): what one line stands for, the symbols, the ratings and '
+              'protection labels, bus arrangements and switching state, and a fault level calculation that walks down '
+              'the diagram.'),
+            ( 'Control Systems',
+              'Control_Systems.md',
+              'Transfer functions, poles, step responses, Bode plots and PID control, taking a DC motor from a physics '
+              'model to a discrete PID loop with anti-windup.'),
+            ( 'Filter Design',
+              'Filter_Design.md',
+              'RC filters, filter order and families, sampling and aliasing, and FIR against IIR digital filters, '
+              'designed to pull a 5 Hz signal out of 50 Hz hum and noise.'),
+            ( 'Darts - Fast Fourier Transform Forecasting Model (FFT)',
+              'FFT_Examples.md',
+              '[The following is a brief demonstration of the FFT forecasting model. This model is especially suited '
+              'for data that is very seasonal. The datasets chosen for this demonstration were selected '
+              'accordingly.](https://unit8co.github.io/darts/examples/03-FFT-examples.html)'),
+            ( 'Nixtla - Electricity Load Forecast',
+              'Electricity_Load_Forecasting.md',
+              '[In this example we will show how to perform electricity load forecasting considering a model capable '
+              'of handling multiple seasonalities '
+              '(MSTL).](https://nixtla.github.io/statsforecast/docs/tutorials/electricityloadforecasting.html)'),
+            ( 'Nixtla - Detect Demand Peaks',
+              'Electricity_Peak_Forecasting.md',
+              '[In this example we will show how to perform electricity load forecasting on the ERCOT (Texas) market '
+              'for detecting daily '
+              'peaks.](https://nixtla.github.io/statsforecast/docs/tutorials/electricitypeakforecasting.html)'),
+            ( 'Sense -> Analyze -> Decide: From IotaWatt to a Home-Battery ROI',
+              'IotaWatt_Battery_ROI.md',
+              'A full loop of home energy: measure circuits with an IotaWatt, forecast load and peaks, then decide '
+              'whether a home battery actually pays for itself.'),
+            ('Electrical Tools', 'Electrical_Tools.md', 'Electrical Engineering Tools'),
+            ( 'Electrical Switch Components',
+              'Electrical_Switch_Components.md',
+              'An electrical switchboard is a critical part of electrical systems that houses various components to '
+              'control and protect electrical circuits. These components include protection devices, control devices, '
+              'measuring instruments, and busbars, among others. In this guide, we’ll dive deeper into **protection '
+              'devices**, which are responsible for safeguarding electrical circuits from faults such as short '
+              'circuits, overloads, and ground faults.')],
+  'Electrical_Motors': [ ( 'Electric Motors',
+                           'Electrical_Motors/Electric_Motors.md',
+                           'An electric motor converts electrical energy into mechanical motion using the interaction '
+                           'between magnetic fields and current-carrying conductors. This guide covers the main motor '
+                           'families (DC, AC, and special types), how they work, how to control them, and how to pick '
+                           'the right one for a job.'),
+                         ( 'Servo Motors',
+                           'Electrical_Motors/Servos.md',
+                           'A servo motor is a closed-loop actuator that moves to and holds a commanded position (or '
+                           'speed/torque) using feedback. Hobby servos take a simple PWM pulse and drive to an angle; '
+                           'industrial servos use encoders and a servo drive for high-precision motion. This guide '
+                           'covers how they work, how they are controlled, and how to program them.'),
+                         ( 'Stepper Motors',
+                           'Electrical_Motors/Stepper_Motors.md',
+                           'A stepper motor divides a full rotation into many equal steps and moves one step at a time '
+                           'as its coils are energized in sequence. This gives precise, repeatable positioning without '
+                           'feedback (open loop). This guide covers how they work, how drivers control them, and how '
+                           'to program step/direction motion.'),
+                         ( 'Brushless Motors (BLDC / PMSM)',
+                           'Electrical_Motors/Brushless_Motors.md',
+                           'A brushless motor puts permanent magnets on the rotor and windings on the stator, '
+                           'replacing mechanical brushes with electronic commutation. This gives high efficiency, high '
+                           'power density and long life, at the cost of needing a controller (ESC). This guide covers '
+                           'how they work, how they are commutated and controlled, and how to program them.')]}

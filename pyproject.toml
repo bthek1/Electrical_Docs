@@ -18,7 +18,7 @@ dependencies = ['numpy', 'scipy', 'pyecharts']
 Repository = "https://github.com/bthek1/Electrical_Docs"
 Documentation = "https://bthek1.github.io/Electrical_Docs"
 
-[project.entry-points.nbdev]
+[project.entry-points.fastship]
 Electrical_Docs = "Electrical_Docs._modidx:d"
 
 [tool.setuptools.dynamic]
@@ -27,5 +27,15 @@ version = {attr = "Electrical_Docs.__version__"}
 [tool.setuptools.packages.find]
 include = ["Electrical_Docs"]
 
-[tool.nbdev]
-custom_sidebar = true
+[tool.fastship]
+math = "dollars"
+title = "Electrical Docs"
+site-url = "https://bthek1.github.io/Electrical_Docs"
+favicon = "favi.svg"
+description = "Electrical theory, signal processing, load forecasting and energy cost"
+open-graph = true
+twitter-card = true
+image = "Logo.svg"
+toc = true
+# fastship publishes every file in ship/ unless excluded; p_ notebooks stay private
+exclude = ["p_*", "*/p_*"]
