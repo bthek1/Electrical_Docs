@@ -140,7 +140,7 @@ href = "https://bthek1.github.io/CSharp_Docs/"
 
 [[tool.fastship.nav-links.children]]
 text = "Nbdev Automation"
-href = "https://bthek1.github.io/nbdevAuto/"
+href = "https://bthek1.github.io/nbship/"
 
 [[tool.fastship.nav-links.children]]
 text = "ROS2 Docs"
