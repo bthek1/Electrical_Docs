@@ -66,7 +66,7 @@ docs = { 'Docs': [ ('Physics Equations', 'Physics_Equations.md', 'Physics Equati
               'measuring instruments, and busbars, among others. In this guide, we’ll dive deeper into **protection '
               'devices**, which are responsible for safeguarding electrical circuits from faults such as short '
               'circuits, overloads, and ground faults.')],
-  'Electrical_Motors': [ ( 'Electric Motors',
+  'Electrical Motors': [ ( 'Electric Motors',
                            'Electrical_Motors/Electric_Motors.md',
                            'An electric motor converts electrical energy into mechanical motion using the interaction '
                            'between magnetic fields and current-carrying conductors. This guide covers the main motor '
