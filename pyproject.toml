@@ -139,7 +139,7 @@ text = "C# Docs"
 href = "https://bthek1.github.io/CSharp_Docs/"
 
 [[tool.fastship.nav-links.children]]
-text = "Nbdev Automation"
+text = "Nbship"
 href = "https://bthek1.github.io/nbship/"
 
 [[tool.fastship.nav-links.children]]
