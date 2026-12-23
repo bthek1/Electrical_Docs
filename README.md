@@ -67,6 +67,16 @@ Four pages, one per family, each covering how it works, how it is driven, and ho
 
 ---
 
+## Library
+
+The repo also installs as a small Python package.
+
+| Page | Covers |
+|--- |--- |
+| [Circuit Calculations](https://bthek1.github.io/Electrical_Docs/circuit_calcs.html) | The `Electrical_Docs.circuits` module: series and parallel resistance, loaded and unloaded voltage dividers, and RC cutoff frequency, each checked with assertions |
+
+---
+
 ## Not Covered Yet
 
 - **No power electronics.** Nothing on rectifiers, buck and boost converters or inverters, which are what connect solar panels and batteries to the three-phase grid.
