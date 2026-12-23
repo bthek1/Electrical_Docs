@@ -5,13 +5,12 @@ d = { 'settings': { 'branch': 'main',
                 'git_url': 'https://github.com/bthek1/Electrical_Docs',
                 'doc_host': 'https://bthek1.github.io',
                 'doc_baseurl': '/Electrical_Docs'},
-  'syms': { 'Electrical_Docs.circuits': { 'Electrical_Docs.circuits.series': ('circuit_calcs.html#series', 'Electrical_Docs/circuits.py'),
-                                          'Electrical_Docs.circuits.parallel': ( 'circuit_calcs.html#parallel',
+  'syms': { 'Electrical_Docs.circuits': { 'Electrical_Docs.circuits.series': ('Circuit_Calcs.html#series', 'Electrical_Docs/circuits.py'),
+                                          'Electrical_Docs.circuits.parallel': ( 'Circuit_Calcs.html#parallel',
                                                                                  'Electrical_Docs/circuits.py'),
-                                          'Electrical_Docs.circuits.divider': ('circuit_calcs.html#divider', 'Electrical_Docs/circuits.py'),
-                                          'Electrical_Docs.circuits.rc_cutoff': ( 'circuit_calcs.html#rc_cutoff',
-                                                                                  'Electrical_Docs/circuits.py')},
-            'Electrical_Docs.p_probe': {'Electrical_Docs.p_probe.probe': ('p_99_privacy_probe.html#probe', 'Electrical_Docs/p_probe.py')}}}
+                                          'Electrical_Docs.circuits.divider': ('Circuit_Calcs.html#divider', 'Electrical_Docs/circuits.py'),
+                                          'Electrical_Docs.circuits.rc_cutoff': ( 'Circuit_Calcs.html#rc_cutoff',
+                                                                                  'Electrical_Docs/circuits.py')}}}
 
 docs = { 'Docs': [ ('Physics Equations', 'Physics_Equations.md', 'Physics Equations'),
             ( 'Electromagnetic Equations',
